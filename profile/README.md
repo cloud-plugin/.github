@@ -18,6 +18,7 @@ Providers, extensions, and developer tools for [Spitzli Cloud](https://spitzli.c
 | --- | --- |
 | Container runtimes | [Docker](https://github.com/cloud-plugin/docker), [Kubernetes](https://github.com/cloud-plugin/kubernetes) |
 | Hosting services | [BuildKit](https://github.com/cloud-plugin/buildkit), [RabbitMQ](https://github.com/cloud-plugin/rabbitmq), [Zitadel](https://github.com/cloud-plugin/zitadel) |
+| Domains and routing | [App Domains](https://github.com/cloud-plugin/app-domains) |
 | Examples | [Project Status](https://github.com/cloud-plugin/project-status), [Release Checklist](https://github.com/cloud-plugin/release-checklist) |
 | Release snapshots | [Provider SDK](https://github.com/cloud-plugin/sdk), [Spitzli UI](https://github.com/cloud-plugin/ui) |
 
