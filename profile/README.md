@@ -28,7 +28,8 @@ live.
 | **identity** | [Zitadel](https://github.com/cloud-plugin/zitadel): organizations, login and SSO |
 | **queue** | [RabbitMQ](https://github.com/cloud-plugin/rabbitmq): durable event delivery |
 | **domains** | [App Domains](https://github.com/cloud-plugin/app-domains): reservations, DNS verification and routing |
-| **vm · dns · bucket** | 🚧 Hetzner, Cloudflare DNS and tunnels, Hetzner DNS and Cloudflare R2 (coming soon) |
+| **vm · dns · bucket** | [hetzner](https://github.com/cloud-plugin/hetzner): servers and DNS · [cloudflare](https://github.com/cloud-plugin/cloudflare): DNS, tunnels and EU R2 |
+| **runner** | [dedicated-vm](https://github.com/cloud-plugin/dedicated-vm): one VM per offering instance, k3s and Helm |
 | **examples** | [Project Status](https://github.com/cloud-plugin/project-status) (provider) · [Release Checklist](https://github.com/cloud-plugin/release-checklist) (UI-only) |
 
 ## Build your own
